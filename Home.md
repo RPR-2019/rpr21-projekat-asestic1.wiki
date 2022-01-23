@@ -11,3 +11,12 @@ Da li to pretrazivanje treba provesti ne samo po tipu namirnice, vec i po kolici
 eventualno mora kupiti minimalna? Da li, u slucaju da se ova funkcija implementira, treba voditi racuna i o cijenama proizvoda?
 8. Da li trebaju postojati posebne kategorije recepata npr. praznicni, veganski i sl?  
 
+Odgovori:
+1. Da to je potrebno
+2. Da
+3. Da
+4. Može se omogućiti pretraga po nazivu namirnice, dodavanje namirnica na profil nije potrebno.
+5. Treba omogućiti pretragu po vremenu, možete sve recepte klasifikovati u 3 kategorije (kratka priprema, srednje kratka priprema, duga priprema) i raditi filtriranje recepata.
+6. Nema unošenja namirnica.
+7. Ne treba ništa
+8. Možete napraviti posebne kategorije koje vam se čine prikladnim i dodati i filtriranje po tome.
